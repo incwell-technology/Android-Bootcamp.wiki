@@ -1,13 +1,46 @@
 ### Android Components
 * Activity, Service, Broadcast Receiver and Content Provider
 * Life cycle of Components
+### Material Design
+* Material Design Concepts
+* Elevation
+* Ripple Effect
+* Typography
+* Material design guidlines
+### Composite and Custom Views
+* Custom Viewgroup
+* Custom View
+* Component base Design
 ### UI layout
 * Fragments
+  * Fragments backstack
+  * Fragments manager
+  * Begin and commit fragment transaction
+* Dialog
+  * Bottom Sheet Dialog
+  * Alert Dialog 
 * Constraint Layout
 * Coordinator Layout
 * Relative Layout
 * Linear Layout
 * Frame Layout
+### Adapters
+* Recyclerview 
+* Adapter
+* Cardview
+* Deletion of Item
+* Addition of Item
+* Notify Dataset Changed
+### Navigation
+* Bottom Menu Navigation
+* Navigation Drawer
+### Menu
+* Menu in toolbar
+### Toolbar
+### Themes and Style
+* Use android default theme and styles
+* Inherit Styles
+### Persist on configuration change
 ### Storage
 * Shared Preferences
 * SQLite
@@ -15,7 +48,6 @@
 ### Navigation
 * Intent
 * Deeplink
-### Android Extensions
 ### Android Jetpack
 * Android KTX
 * Data Binding
@@ -28,7 +60,10 @@
 * WorkManager
 ### Download Manager
 ### Uses of External Libraries
-### Image Loading Library
+* Retrofit
+* Glide
+* Hawk
+* Event Bus
 ### Notifications
 ### Permissions
 ### Multi-Threading
@@ -43,5 +78,7 @@
 * App signing
 * App Release
 * Fastlane Deployment 
+### Firebase
+
 
 
