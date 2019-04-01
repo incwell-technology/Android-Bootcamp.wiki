@@ -77,8 +77,30 @@
 ### Application Deployment
 * App signing
 * App Release
-* Fastlane Deployment 
 ### Firebase
+
+
+***
+## Advanced Android Development
+* Library Development
+* Custom Views
+* Component base design
+* Reactive Programming
+* Clean Code
+* Code Review
+* Architecture Setup
+* Unit Testing and Test Driven Development
+* Refactor Code
+* Library Customization
+* Problem Solving Techniques
+* Deployment Automation
+* Debugging Techniques
+* Performance Monitoring and controlling
+* Handling critical updates
+* Functional Programming
+* Kotlin coroutines
+* Multithreading( Looper, Handlers and Thread pool )
+
 
 
 
