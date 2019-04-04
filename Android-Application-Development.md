@@ -1,15 +1,19 @@
 ***
 ## Beginner
+
 ### Android Components
 * Activity, Service, Broadcast Receiver and Content Provider
 * Life cycle of Components
+
 ### Logging and using logcats
 * Using Logcat
 * Creating own functions for logging
 * Using logging library
+
 ### Runtime Permission
 * Handling runtime permission
 * Using runtime permission library
+
 ### Material Design
 * Material Design Concepts
 * Elevation
@@ -29,7 +33,7 @@
 
 ### UI layout
 * Fragments
-  * Fragments backstack
+  * Fragments back stack
   * Fragments manager
   * Begin and commit fragment transaction
 * Constraint Layout
@@ -37,11 +41,11 @@
 * Relative Layout
 * Linear Layout
 * Frame Layout
-* Cardview
+* Card view
 ### Adapters
 * Recyclerview 
 * Recylerview Adapter
-* Cardview
+* Card view
 * Deletion of Item
 * Addition of Item
 * Notify Dataset Changed
@@ -59,11 +63,11 @@
 ### Supporting Screens with Different Resolutions and Sizes
 * Using Configuration Qualifiers
 * Converting dp and sp to pixels
-* Text size and different android screen sizes
+* Text size and different Android screen sizes
 
 ### Formatting Strings
 * Formatting String Resource
-* Formatting data types to String and vise versa
+* Formatting data types to String and vice-versa
 * Format a timestamp to string
 
 ### Vector Drawables
@@ -73,12 +77,15 @@
 ### Menu
 * Adding menu in toolbar
 * Menu Click Action 
+
 ### Progaurd
 * Why progaurd
 * Adding progaurd provided by library
 * Handling missing classes in the packages
+
 ### Orientation Change
 * Persist data on configuration change
+
 ### Retrofit
 * Gson
 * Okhttp
@@ -102,7 +109,9 @@
 * Use android default theme and styles
 * Inherit Styles
 * Referencing theme attributes on UI elements
-* 
+* Primary Color, Primary Dark, Accent Color
+* Exploration of styles and themes in android sdk
+
 ### Storage
 * Key-value storage
   * Shared Preferences
@@ -111,9 +120,11 @@
 * ORM
 * File
 * Libraries for the storage (Realm, Hawk)
+
 ### Navigation
 * Intent
 * Deeplink
+
 ### Android Jetpack
 * Android KTX
 * Data Binding
@@ -130,18 +141,24 @@
 * Glide
 * Hawk
 * Event Bus
+
 ### Notifications
+
 ### Multi-Threading
+
 ### Animations and Transition
 * Shared Element Transition
 * Translate,Scale and Rotate
+
 ### Android Architectures
 * MVVM
 * MVP
 * Clean Architecture
+
 ### Application Deployment
 * App signing
 * App Release
+
 ### Firebase
 
 
