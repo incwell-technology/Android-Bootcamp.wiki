@@ -1,50 +1,114 @@
+***
+## Beginner
 ### Android Components
 * Activity, Service, Broadcast Receiver and Content Provider
 * Life cycle of Components
+### Logging and using logcats
+* Using Logcat
+* Creating own functions for logging
+* Using logging library
+### Runtime Permission
+* Handling runtime permission
+* Using runtime permission library
 ### Material Design
 * Material Design Concepts
 * Elevation
 * Ripple Effect
 * Typography
 * Material design guidlines
-### Composite and Custom Views
-* Custom Viewgroup
-* Custom View
-* Component base Design
+* Toolbar
+* Floating Action button
+* Snackbar, Toast 
+* Navigation drawer
+* Tablayout
+* BottomNavigationView
+* Dialog
+  * Bottom Sheet Dialog
+  * Alert Dialog 
+* Chip
+
 ### UI layout
 * Fragments
   * Fragments backstack
   * Fragments manager
   * Begin and commit fragment transaction
-* Dialog
-  * Bottom Sheet Dialog
-  * Alert Dialog 
 * Constraint Layout
 * Coordinator Layout
 * Relative Layout
 * Linear Layout
 * Frame Layout
+* Cardview
 ### Adapters
 * Recyclerview 
-* Adapter
+* Recylerview Adapter
 * Cardview
 * Deletion of Item
 * Addition of Item
 * Notify Dataset Changed
-### Navigation
-* Bottom Menu Navigation
-* Navigation Drawer
+* Item Decoration
+* Gridlayout Manager
+* ViewHolder
+* List Adapter
+* Nested Recyclerview
+* CliptoPadding
+
+### Internationalization and Localization
+* RTL support
+* Providing Alternative strings
+
+### Supporting Screens with Different Resolutions and Sizes
+* Using Configuration Qualifiers
+* Converting dp and sp to pixels
+* Text size and different android screen sizes
+
+### Formatting Strings
+* Formatting String Resource
+* Formatting data types to String and vise versa
+* Format a timestamp to string
+
+### Vector Drawables
+* Importing SVG file as VectorDrawable
+* VectorDrawable Usage example
+
 ### Menu
-* Menu in toolbar
-### Toolbar
+* Adding menu in toolbar
+* Menu Click Action 
+### Progaurd
+* Why progaurd
+* Adding progaurd provided by library
+* Handling missing classes in the packages
+### Orientation Change
+* Persist data on configuration change
+### Retrofit
+* Gson
+* Okhttp
+* Retrofit
+* Request Interceptor
+* Response Interceptor
+* Retrofit ConverterFactory
+* Retrofit serializer
+* Network Logger
+* Retrofit Response Wrapper
+
+
+### Parcelable and Serializable
+* Parcelable
+* Serializable
+* Passing the parcelable and serializable class
+
+### Location
+
 ### Themes and Style
 * Use android default theme and styles
 * Inherit Styles
-### Persist on configuration change
 ### Storage
-* Shared Preferences
+* Key-value storage
+  * Shared Preferences
+  * Using functions provided by androidx
 * SQLite
+* ORM
 * File
+* Libraries for the storage (Realm, Hawk)
 ### Navigation
 * Intent
 * Deeplink
@@ -58,14 +122,13 @@
 * Room
 * ViewModel
 * WorkManager
-### Download Manager
+
 ### Uses of External Libraries
 * Retrofit
 * Glide
 * Hawk
 * Event Bus
 ### Notifications
-### Permissions
 ### Multi-Threading
 ### Animations and Transition
 * Shared Element Transition
@@ -84,6 +147,10 @@
 ## Advanced Android Development
 * Library Development
 * Custom Views
+  * Create custom views
+  * Create custom attributes
+  * Draw on canvas
+  * Create compound views
 * Component base design
 * Reactive Programming
 * Clean Code
@@ -100,6 +167,20 @@
 * Functional Programming
 * Kotlin coroutines
 * Multithreading( Looper, Handlers and Thread pool )
+* Dependency Injection
+* Continuous integration and Continuous Delivery
+* Performance monitoring tools
+* Crash Reporting tools
+* Saving passwords securely
+* Optimization
+  * Progaurd
+  * Memory Leaks
+  * Memory Monitor
+* Design Patterns
+* Android Debug Bridge
+* Annotation Processor
+* Data Binding
+* 
 
 
 
