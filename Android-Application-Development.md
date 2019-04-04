@@ -101,6 +101,8 @@
 ### Themes and Style
 * Use android default theme and styles
 * Inherit Styles
+* Referencing theme attributes on UI elements
+* 
 ### Storage
 * Key-value storage
   * Shared Preferences
