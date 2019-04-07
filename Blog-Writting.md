@@ -1,0 +1,3 @@
+- Writing a blog in software development
+- Sharing the blog over a relevant user group
+- Join the relevant group to share the knowledge
