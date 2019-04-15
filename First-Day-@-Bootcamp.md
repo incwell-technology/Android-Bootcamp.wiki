@@ -1,0 +1,2 @@
+- Course orientation
+- Join GitHub [classroom](https://classroom.github.com/classrooms/47317651-android-bootcamp)
